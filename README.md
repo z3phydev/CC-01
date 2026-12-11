@@ -43,7 +43,9 @@ A special thanks to **[PCBWay](https://www.pcbway.com/)** for making sponsoring 
 
 ## Photo's
 
-~To be added
+<img width="1500" height="2190" alt="Iso" src="https://github.com/user-attachments/assets/03a43e02-42c5-4855-9a02-1762130e09ea" />
+
+<img width="1600" height="2843" alt="Topdown" src="https://github.com/user-attachments/assets/005f17f5-f928-4b5c-a50c-e4e89e928483" />
 
 ---
 
