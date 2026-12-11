@@ -39,7 +39,7 @@ A special thanks to **[PCBWay](https://www.pcbway.com/)** for making sponsoring 
 
 ## Schematic
 
-<img width="3508" height="2480" alt="image" src="https://github.com/user-attachments/assets/dfa173ba-aad7-4d34-ba0a-70d62b1c4240" />
+<img width="2376" height="1646" alt="image" src="https://github.com/user-attachments/assets/f47ddd94-a0c1-4b01-8240-a04c6f191bde" />
 
 ## Photo's
 
